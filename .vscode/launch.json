@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/avinandan/Serious Stuff/aoc26",
+      "program": "/Users/avinandan/Serious Stuff/aoc26/build/Debug/outDebug"
+    }
+  ]
+}
