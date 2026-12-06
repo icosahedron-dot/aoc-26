@@ -25,13 +25,21 @@ int main(){
         return a.second > b.second;
     });
 
-    int ans = 1;
+    int ans1 = 1;
     int count = 0;
     for(auto it = arr.begin(); it<arr.end() && count<3; ++it, ++count){
-        std::cout<<(it->second)<<" ";
-        ans*=std::stoi(it->first);
+        ans1*=std::stoi(it->first);
+    }
+
+    std::reverse(arr.begin(), arr.end());
+
+    int ans2 = 1;
+    count = 0;
+    for(auto it = arr.begin(); it<arr.end() && count<3; ++it, ++count){
+        ans2*=std::stoi(it->first);
     }
     std::cout<<std::endl;
-    std::cout<<ans<<std::endl;
+    std::cout<<"Part 1 answer: "<<ans1<<std::endl;
+    std::cout<<"Part 2 answer: "<<ans2<<std::endl;
     return 0;
 }
